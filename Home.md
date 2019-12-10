@@ -1,1 +1,1 @@
-Welcome to the funkymonkyeddy.github.io wiki!
+Welcome to funkymonkyeddy.github.io wiki!
